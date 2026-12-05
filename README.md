@@ -33,8 +33,8 @@ Manual Trigger -> Edit Fields -> Basic LLM Chain (Gemini Chat Model
 More details are in [AGENTS.md](AGENTS.md).
 
 ## Screenshots
-The `screenshots` folder has three runs with different ideas and
-tones, plus the full workflow.
+The images in this repo (run1, run2, run3 and workflows-canvas) show
+three runs with different ideas and tones, plus the full workflow.
 
 ## Difficulties I faced
 
